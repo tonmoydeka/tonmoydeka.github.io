@@ -138,6 +138,17 @@ p { margin: 0 0 1em; }
 }
 .sub:first-child { margin-top: 0; }
 
+/* Photos */
+.portrait {
+  display: block; width: 100%; max-width: 260px; height: auto;
+  aspect-ratio: 4 / 5; object-fit: cover;
+  border-radius: 14px; margin-bottom: 20px;
+  box-shadow: 0 10px 30px rgba(7, 11, 24, .12);
+}
+.conf-photo { margin: 0 0 28px; }
+.conf-photo img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.conf-photo figcaption { font-size: .88rem; color: var(--muted); margin-top: 10px; }
+
 /* Facts */
 .facts dl { margin: 0; }
 .facts dl > div { display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
@@ -236,6 +247,8 @@ p { margin: 0 0 1em; }
   .section { grid-template-columns: 1fr; gap: 24px; padding: 64px 24px; }
   .section.view.active { padding-top: 100px; }
   .two-col { grid-template-columns: 1fr; gap: 32px; }
+  .facts { order: -1; }
+  .portrait { max-width: 200px; }
   .cards { grid-template-columns: 1fr; }
 }
 @media (max-width: 760px) {
